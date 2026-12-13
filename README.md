@@ -59,7 +59,7 @@ Aplicaciones construidas de punta a punta, del modelo de datos a la interfaz.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Daniel-RN24/MercadoBarrio_Frontend">MercadoBarrio</a></h4>
+      <h4><a href="https://github.com/Daniel-RN24/MercadoBarrio">MercadoBarrio</a></h4>
       <p>Comercio hiperlocal con mapa de tiendas: catálogo, inventario y ventas para los comerciantes, y un mapa interactivo con las tiendas del barrio, filtrable por categoría.</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
