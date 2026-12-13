@@ -4,8 +4,8 @@
 
 <a href="https://daniel-ramirez-navarro.netlify.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=700&size=26&duration=3200&pause=1400&color=8EA2FF&center=true&vCenter=true&width=640&height=48&lines=Convierto+hojas+de+c%C3%A1lculo+en+aplicaciones.;Laravel+%C2%B7+React+%C2%B7+Node.js;Del+modelo+de+datos+a+la+interfaz.;Ventas%2C+mapas+y+turnos+en+tiempo+real." />
-    <img src="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=700&size=26&duration=3200&pause=1400&color=3355FF&center=true&vCenter=true&width=640&height=48&lines=Convierto+hojas+de+c%C3%A1lculo+en+aplicaciones.;Laravel+%C2%B7+React+%C2%B7+Node.js;Del+modelo+de+datos+a+la+interfaz.;Ventas%2C+mapas+y+turnos+en+tiempo+real." alt="Convierto hojas de cálculo en aplicaciones." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=700&size=26&duration=3200&pause=1400&color=8EA2FF&center=true&vCenter=true&width=640&height=48&lines=Convierto+hojas+de+c%C3%A1lculo+en+aplicaciones.;Laravel+%C2%B7+React+%C2%B7+Node.js;Del+modelo+de+datos+a+la+interfaz.;Ventas+y+turnos+en+tiempo+real." />
+    <img src="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=700&size=26&duration=3200&pause=1400&color=3355FF&center=true&vCenter=true&width=640&height=48&lines=Convierto+hojas+de+c%C3%A1lculo+en+aplicaciones.;Laravel+%C2%B7+React+%C2%B7+Node.js;Del+modelo+de+datos+a+la+interfaz.;Ventas+y+turnos+en+tiempo+real." alt="Convierto hojas de cálculo en aplicaciones." />
   </picture>
 </a>
 
@@ -60,7 +60,7 @@ Aplicaciones construidas de punta a punta, del modelo de datos a la interfaz.
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Daniel-RN24/MercadoBarrio_Frontend">MercadoBarrio</a></h4>
-      <p>Comercio hiperlocal con mapa en vivo: catálogo, inventario y ventas para los comerciantes, y un mapa interactivo en tiempo real para descubrir tiendas cercanas.</p>
+      <p>Comercio hiperlocal con mapa de tiendas: catálogo, inventario y ventas para los comerciantes, y un mapa interactivo con las tiendas del barrio, filtrable por categoría.</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
